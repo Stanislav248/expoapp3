@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Мій улюбленець",
+    "slug": "moj-ulyublenets",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
